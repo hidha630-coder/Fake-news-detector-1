@@ -1,0 +1,45 @@
+body {
+font-family: Arial;
+background-color: #f4f4f4;
+text-align: center;
+}
+
+.container {
+margin-top: 50px;
+}
+
+
+
+
+input {
+width: 60%;
+padding: 10px;
+height: 150px;
+}
+
+button {
+padding: 10px 20px;
+margin-top: 10px;
+cursor: pointer;
+}
+
+.progress-container {
+width: 60%;
+height: 25px;
+background-color: #ddd;
+margin: 20px auto;
+border-radius: 20px;
+overflow: hidden;
+}
+
+.progress-bar {
+height: 100%;
+width: 0%;
+background-color: red;
+text-align: center;
+line-height: 25px;
+color: white;
+border-radius: 20px;
+transition: width 1s ease-in-out;
+}
+
